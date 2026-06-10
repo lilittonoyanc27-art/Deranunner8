@@ -1,0 +1,6 @@
+{
+  "name": "Իսպաներենի Դերանունների Ուսուցում",
+  "description": "Իսպաներեն ուղիղ և անուղղակի դերանունների ինտերակտիվ ուսուցողական հարթակ տեսական նյութով և 6 խաղերով։",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
